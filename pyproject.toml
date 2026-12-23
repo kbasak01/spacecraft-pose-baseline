@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speedpose"
+version = "0.1.0"
+description = "Monocular 6DOF spacecraft pose estimation on SPEED+ with keypoints and PnP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Kumardip Basak" }]
+keywords = ["pose-estimation", "spacecraft", "speed-plus", "pnp", "onnx", "domain-gap"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+]
+# Pinned in requirements.txt (CUDA) and requirements-ci.txt (CPU).
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kbasak01/spacecraft-pose-baseline"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "scripts"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "SIM", # flake8-simplify
+]
+ignore = [
+    "E501", # line length is enforced by the formatter, not the linter
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["speedpose"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

@@ -1,0 +1,24 @@
+# CUDA 12.8 environment. Install with:
+#   uv pip install -r requirements.txt --index-strategy unsafe-best-match
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+timm==1.0.28
+numpy==2.4.4
+scipy==1.17.1
+
+opencv-python-headless==5.0.0.93
+albumentations==2.0.8
+pillow==12.2.0
+
+onnx==1.22.0
+# ONNX Runtime 1.28 links against TensorRT 10, not 11.
+tensorrt-cu12==10.9.0.34
+# The PyPI wheel of the same version is a CUDA 13 build, which falls back to the CPU on CUDA 12.
+onnxruntime-gpu @ https://aiinfra.pkgs.visualstudio.com/2692857e-05ef-43b4-ba9c-ccf1c22c437c/_packaging/9387c3aa-d9ad-4513-968c-383f6f7f53b8/pypi/download/onnxruntime-gpu/1.28/onnxruntime_gpu-1.28.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+pyyaml==6.0.3
+matplotlib==3.11.1
+
+ruff==0.16.1

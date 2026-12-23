@@ -1,0 +1,6 @@
+# How the SPEED+ labels map to a rotation. Order and transpose were checked by projecting the
+# wireframe onto synthetic training images; the distortion follows camera.json.
+quaternion_order: scalar_first
+transpose_rotation: false
+apply_distortion: true
+resolved_by: wireframe overlap on 129 synthetic/train images; distortion from camera.json

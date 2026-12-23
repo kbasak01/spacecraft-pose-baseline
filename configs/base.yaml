@@ -1,0 +1,67 @@
+# Shared settings; every other config inherits from this file. Paths are relative to the repo root.
+
+paths:
+  dataset_root: data/speedplus
+  camera_json: data/speedplus/camera.json
+  crop_cache: data/cache/crops_320
+  keypoint_labels: data/labels
+  wireframe: assets/tango_keypoints_3d.npy
+  pose_convention: configs/pose_convention.yaml
+  output_root: runs
+  results_root: results
+
+runtime:
+  seed: 1337
+  device: cuda
+  amp_dtype: bfloat16
+  cudnn_benchmark: true
+  num_workers: 16
+  pin_memory: true
+
+dataset:
+  image_width: 1920
+  image_height: 1200
+  num_keypoints: 11
+  train_domain: synthetic
+  train_split: train
+  val_domain: synthetic
+  val_split: validation
+  test_domains: [lightbox, sunlamp]
+
+crop:
+  # Margins are relative to the tight box around the visible keypoints. The cached crop is larger
+  # than the network input, so that training can jitter margin and position without upsampling.
+  # margin_train_max * (1 + 2 * translation_jitter) must stay below cache_margin.
+  size: 256                             # network input edge, px
+  cache_size: 320                       # cached crop edge, px
+  cache_margin: 1.6
+  margin_train_min: 1.15
+  margin_train_max: 1.45
+  margin_eval: 1.3
+  translation_jitter: 0.04              # fraction of the sampling window, training only
+
+pnp:
+  method: EPNP
+  reprojection_threshold_px: 5.0        # full-frame pixels, not crop pixels
+  min_inliers: 6
+  iterations: 1000
+  confidence: 0.99
+  refine: true                          # solvePnPRefineVVS on the inliers
+  use_keypoint_confidence: true
+  confidence_min: 0.2                   # keypoints below this are left out of the refinement
+
+outliers:
+  # A sample is an outlier if PnP fails, has fewer than pnp.min_inliers inliers, or if
+  # E_t / ||t_gt|| exceeds this limit. The capped E_pose uses the same limit.
+  normalised_translation_limit: 1.0
+
+metrics:
+  # Calibration limits of the TRON facility, for lightbox and sunlamp only.
+  hil_translation_threshold_m_per_m: 0.002173
+  hil_rotation_threshold_deg: 0.169
+  arccos_clamp_eps: 1.0e-7              # rotation loss only; the metric clamps to [0, 1]
+
+eval:
+  # Bins of the error-against-range figure, metres.
+  range_bin_edges_m: [2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.5]
+  range_bin_min_samples: 25
