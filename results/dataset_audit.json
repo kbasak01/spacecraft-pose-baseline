@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "lightbox/test": 6740,
+    "sunlamp/test": 2791,
+    "synthetic/train": 47966,
+    "synthetic/validation": 11994
+  },
+  "domain_totals": {
+    "lightbox": 6740,
+    "sunlamp": 2791,
+    "synthetic": 59960
+  },
+  "intrinsics": {
+    "cx": 960.0,
+    "cy": 600.0,
+    "distortion": [
+      -0.22383016606510672,
+      0.5140979708910638,
+      -0.0006649961199834066,
+      -0.00021404771667484594,
+      -0.13124227429077406
+    ],
+    "fx": 2988.5795163815555,
+    "fy": 2988.3401159176124,
+    "height": 1200,
+    "width": 1920
+  },
+  "image_sizes": {
+    "lightbox": {
+      "1920x1200": 6740
+    },
+    "sunlamp": {
+      "1920x1200": 2791
+    },
+    "synthetic": {
+      "1920x1200": 59960
+    }
+  },
+  "missing_files": {
+    "lightbox": 0,
+    "sunlamp": 0,
+    "synthetic": 0
+  },
+  "orphaned_files": {
+    "lightbox": 0,
+    "sunlamp": 0,
+    "synthetic": 0
+  },
+  "quaternion_max_norm_deviation": {
+    "lightbox/test": 8.164580123093401e-13,
+    "sunlamp/test": 8.137934770502397e-13,
+    "synthetic/train": 8.741978821946716e-07,
+    "synthetic/validation": 8.188628352057137e-07
+  },
+  "train_validation_overlap": 0,
+  "translation_range_m": {
+    "lightbox/test": {
+      "min": 2.4673055072279637,
+      "median": 5.998957310153893,
+      "max": 9.552369510728036
+    },
+    "sunlamp/test": {
+      "min": 2.480217147714629,
+      "median": 5.996369159155986,
+      "max": 9.549621172256971
+    },
+    "synthetic/train": {
+      "min": 2.250041877011626,
+      "median": 6.139966722542039,
+      "max": 9.999977671758423
+    },
+    "synthetic/validation": {
+      "min": 2.251320429563726,
+      "median": 6.149597615239467,
+      "max": 9.999693475768845
+    }
+  }
+}

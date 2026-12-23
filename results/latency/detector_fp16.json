@@ -1,0 +1,188 @@
+{
+  "model": "detector_fp16",
+  "onnx": "detector_fp16.onnx",
+  "rows": [
+    {
+      "provider": "TensorrtExecutionProvider",
+      "batch_size": 1,
+      "p50_ms": 1.009767999903488,
+      "p90_ms": 2.157788600288768,
+      "p99_ms": 2.398203300022032,
+      "max_ms": 2.5984929998230655,
+      "throughput_fps": 990.326490932153,
+      "h2d_ms": 0.08102099991447176,
+      "d2h_ms": 0.05008799985262158,
+      "peak_gpu_memory_bytes": 1778909184,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "TensorrtExecutionProvider",
+      "batch_size": 4,
+      "p50_ms": 1.0907925000083196,
+      "p90_ms": 2.0001260997560166,
+      "p99_ms": 2.7202350800598647,
+      "max_ms": 3.1377259997498186,
+      "throughput_fps": 3667.058583524815,
+      "h2d_ms": 0.1342824998573633,
+      "d2h_ms": 0.05684150005436095,
+      "peak_gpu_memory_bytes": 1787297792,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "TensorrtExecutionProvider",
+      "batch_size": 8,
+      "p50_ms": 1.1846840000089287,
+      "p90_ms": 2.048366499820986,
+      "p99_ms": 2.251832040001318,
+      "max_ms": 3.2572190002611023,
+      "throughput_fps": 6752.855613766798,
+      "h2d_ms": 0.1946685001712467,
+      "d2h_ms": 0.051870999868697254,
+      "peak_gpu_memory_bytes": 1795686400,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "TensorrtExecutionProvider",
+      "batch_size": 16,
+      "p50_ms": 1.5333060000557452,
+      "p90_ms": 2.1115939002356754,
+      "p99_ms": 2.2409534499911388,
+      "max_ms": 3.1459050001103606,
+      "throughput_fps": 10434.968622974344,
+      "h2d_ms": 0.3056605000892887,
+      "d2h_ms": 0.06799500010856718,
+      "peak_gpu_memory_bytes": 1808269312,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "batch_size": 1,
+      "p50_ms": 3.036832000134382,
+      "p90_ms": 4.3710413997359865,
+      "p99_ms": 5.967062359982265,
+      "max_ms": 6.622607000281278,
+      "throughput_fps": 329.29052379445073,
+      "h2d_ms": 0.10680099990167946,
+      "d2h_ms": 0.07315700008803105,
+      "peak_gpu_memory_bytes": 1334312960,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "batch_size": 4,
+      "p50_ms": 2.824256499934563,
+      "p90_ms": 4.457674000059342,
+      "p99_ms": 4.839474340174092,
+      "max_ms": 6.327223999960552,
+      "throughput_fps": 1416.30195419314,
+      "h2d_ms": 0.14473300007011858,
+      "d2h_ms": 0.06864300007691782,
+      "peak_gpu_memory_bytes": 1346895872,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "batch_size": 8,
+      "p50_ms": 2.1446649998324574,
+      "p90_ms": 4.370462499764471,
+      "p99_ms": 6.02174224974533,
+      "max_ms": 6.317864000266127,
+      "throughput_fps": 3730.1862997833996,
+      "h2d_ms": 0.2095065001412877,
+      "d2h_ms": 0.05063500020696665,
+      "peak_gpu_memory_bytes": 1346895872,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "batch_size": 16,
+      "p50_ms": 2.5412909999431577,
+      "p90_ms": 4.367596800238971,
+      "p99_ms": 4.86982888969578,
+      "max_ms": 6.415772000309516,
+      "throughput_fps": 6296.012538649797,
+      "h2d_ms": 0.3022359999249602,
+      "d2h_ms": 0.06019450029270956,
+      "peak_gpu_memory_bytes": 1363673088,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CPUExecutionProvider",
+      "batch_size": 1,
+      "p50_ms": 2.19235600002321,
+      "p90_ms": 2.2705728998062114,
+      "p99_ms": 2.3773187802089524,
+      "max_ms": 2.560911000273336,
+      "throughput_fps": 456.1303000011919,
+      "h2d_ms": 0.02391549992353248,
+      "d2h_ms": 0.005444499947770964,
+      "peak_gpu_memory_bytes": 0,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CPUExecutionProvider",
+      "batch_size": 4,
+      "p50_ms": 4.046001500000784,
+      "p90_ms": 4.30097599983128,
+      "p99_ms": 4.958985629855306,
+      "max_ms": 6.23743200003446,
+      "throughput_fps": 988.6303798946255,
+      "h2d_ms": 0.04973199997948541,
+      "d2h_ms": 0.011250500165260746,
+      "peak_gpu_memory_bytes": 0,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CPUExecutionProvider",
+      "batch_size": 8,
+      "p50_ms": 5.182752000109758,
+      "p90_ms": 5.518734099632638,
+      "p99_ms": 5.992732409972632,
+      "max_ms": 7.6323019998199015,
+      "throughput_fps": 1543.581479459287,
+      "h2d_ms": 0.06848900034128746,
+      "d2h_ms": 0.014955500091673457,
+      "peak_gpu_memory_bytes": 0,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    },
+    {
+      "provider": "CPUExecutionProvider",
+      "batch_size": 16,
+      "p50_ms": 8.65863049989457,
+      "p90_ms": 8.98847850007769,
+      "p99_ms": 9.528103690231546,
+      "max_ms": 10.381898000105139,
+      "throughput_fps": 1847.8672811127371,
+      "h2d_ms": 0.07119850010894879,
+      "d2h_ms": 0.015906500038909144,
+      "peak_gpu_memory_bytes": 0,
+      "warmup_iters": 50,
+      "timed_iters": 500
+    }
+  ],
+  "node_assignment": {
+    "TensorrtExecutionProvider": {
+      "TensorrtExecutionProvider": 1
+    },
+    "CUDAExecutionProvider": {
+      "CUDAExecutionProvider": 129
+    },
+    "CPUExecutionProvider": {
+      "CPUExecutionProvider": 156
+    }
+  },
+  "tensorrt_engine_build_seconds": {
+    "1": 38.19671357700008
+  }
+}

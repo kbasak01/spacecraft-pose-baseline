@@ -1,0 +1,174 @@
+{
+  "run": "direct_regression_a1",
+  "model": "direct_pose",
+  "checkpoint": "runs/direct_regression_a1/best.pt",
+  "domain": "synthetic",
+  "split": "validation",
+  "samples": 512,
+  "provider": "CUDAExecutionProvider",
+  "onnx_fp32": "exports/direct_regression_a1.onnx",
+  "onnx_fp16": "exports/direct_regression_a1_fp16.onnx",
+  "outputs": [
+    "quaternion",
+    "translation"
+  ],
+  "tolerances": {
+    "fp32": {
+      "tensor_max_abs": 0.0001,
+      "pose_rotation_deg": 0.01,
+      "pose_translation_normalised": 0.0001
+    },
+    "fp16": {
+      "tensor_max_abs": 0.05,
+      "pose_rotation_deg": 0.5,
+      "pose_translation_normalised": 0.005
+    }
+  },
+  "tensor_parity": {
+    "ort_fp32": {
+      "quaternion": {
+        "max": 0.0012524127960205078,
+        "mean": 2.2063758763124497e-05,
+        "p99": 0.00011606380343437177
+      },
+      "translation": {
+        "max": 0.0033512115478515625,
+        "mean": 0.0002770764337280222,
+        "p99": 0.002361989021301274
+      }
+    },
+    "ort_fp16": {
+      "quaternion": {
+        "max": 0.017208874225616455,
+        "mean": 0.0001444107874419842,
+        "p99": 0.0007325530052185058
+      },
+      "translation": {
+        "max": 0.019553184509277344,
+        "mean": 0.0016166433755036753,
+        "p99": 0.011123013496398926
+      }
+    }
+  },
+  "pose_parity": {
+    "ort_fp32": {
+      "compared": 512,
+      "rotation_deg_max": 0.2129257786722799,
+      "rotation_deg_median": 0.004364079471128771,
+      "translation_normalised_max": 0.000461012642694263,
+      "translation_normalised_median": 9.435291564395575e-05
+    },
+    "ort_fp16": {
+      "compared": 512,
+      "rotation_deg_max": 2.0187798228082663,
+      "rotation_deg_median": 0.0288328948476137,
+      "translation_normalised_max": 0.004137410588731694,
+      "translation_normalised_median": 0.0005611513748105547
+    }
+  },
+  "tf32_ablation": {
+    "samples": 192,
+    "cells": {
+      "torch_tf32=True|ort_tf32=True": {
+        "quaternion": {
+          "max": 0.0005069077014923096,
+          "mean": 1.9635531316453125e-05,
+          "p99": 9.19473916292196e-05
+        },
+        "translation": {
+          "max": 0.0029420852661132812,
+          "mean": 0.0002807691044937302,
+          "p99": 0.002397298812866211
+        }
+      },
+      "torch_tf32=True|ort_tf32=False": {
+        "quaternion": {
+          "max": 0.00016489624977111816,
+          "mean": 1.3815578010204868e-05,
+          "p99": 6.477177143096965e-05
+        },
+        "translation": {
+          "max": 0.0022687911987304688,
+          "mean": 0.0001493119553843927,
+          "p99": 0.0013200044631958008
+        }
+      },
+      "torch_tf32=False|ort_tf32=True": {
+        "quaternion": {
+          "max": 0.0005471706390380859,
+          "mean": 1.611686154016449e-05,
+          "p99": 9.503990411758441e-05
+        },
+        "translation": {
+          "max": 0.0031919479370117188,
+          "mean": 0.0003326371087395172,
+          "p99": 0.002625107765197754
+        }
+      },
+      "torch_tf32=False|ort_tf32=False": {
+        "quaternion": {
+          "max": 1.1920928955078125e-06,
+          "mean": 6.31968456824931e-08,
+          "p99": 2.6807188987732117e-07
+        },
+        "translation": {
+          "max": 1.33514404296875e-05,
+          "mean": 9.94723652386003e-07,
+          "p99": 7.62939453125e-06
+        }
+      }
+    }
+  },
+  "tolerance_check": {
+    "checks": {
+      "ort_fp32.tensor.quaternion": {
+        "measured": 0.0012524127960205078,
+        "threshold": 0.0001,
+        "within": false
+      },
+      "ort_fp32.tensor.translation": {
+        "measured": 0.0033512115478515625,
+        "threshold": 0.0001,
+        "within": false
+      },
+      "ort_fp32.pose.rotation_deg": {
+        "measured": 0.2129257786722799,
+        "threshold": 0.01,
+        "within": false
+      },
+      "ort_fp32.pose.translation_normalised": {
+        "measured": 0.000461012642694263,
+        "threshold": 0.0001,
+        "within": false
+      },
+      "ort_fp16.tensor.quaternion": {
+        "measured": 0.017208874225616455,
+        "threshold": 0.05,
+        "within": true
+      },
+      "ort_fp16.tensor.translation": {
+        "measured": 0.019553184509277344,
+        "threshold": 0.05,
+        "within": true
+      },
+      "ort_fp16.pose.rotation_deg": {
+        "measured": 2.0187798228082663,
+        "threshold": 0.5,
+        "within": false
+      },
+      "ort_fp16.pose.translation_normalised": {
+        "measured": 0.004137410588731694,
+        "threshold": 0.005,
+        "within": true
+      }
+    },
+    "failed": [
+      "ort_fp16.pose.rotation_deg",
+      "ort_fp32.pose.rotation_deg",
+      "ort_fp32.pose.translation_normalised",
+      "ort_fp32.tensor.quaternion",
+      "ort_fp32.tensor.translation"
+    ],
+    "all_within": false
+  }
+}

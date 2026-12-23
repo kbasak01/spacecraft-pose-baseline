@@ -1,0 +1,51 @@
+{
+  "detector": {
+    "epochs": 25,
+    "selected_epoch": 24,
+    "train_seconds": 1351.41,
+    "val_seconds": 292.71,
+    "peak_gpu_memory_bytes": 716121088
+  },
+  "keypoint_a0": {
+    "epochs": 75,
+    "selected_epoch": 26,
+    "train_seconds": 6113.96,
+    "val_seconds": 1066.55,
+    "peak_gpu_memory_bytes": 1665381888
+  },
+  "keypoint_a1": {
+    "epochs": 75,
+    "selected_epoch": 70,
+    "train_seconds": 5802.75,
+    "val_seconds": 1089.09,
+    "peak_gpu_memory_bytes": 1665381888
+  },
+  "keypoint_a2": {
+    "epochs": 75,
+    "selected_epoch": 73,
+    "train_seconds": 5850.57,
+    "val_seconds": 1093.93,
+    "peak_gpu_memory_bytes": 1665381888
+  },
+  "direct_regression_a0": {
+    "epochs": 75,
+    "selected_epoch": 52,
+    "train_seconds": 4880.13,
+    "val_seconds": 532.63,
+    "peak_gpu_memory_bytes": 1047283200
+  },
+  "direct_regression_a1": {
+    "epochs": 75,
+    "selected_epoch": 74,
+    "train_seconds": 4557.73,
+    "val_seconds": 543.77,
+    "peak_gpu_memory_bytes": 1047283200
+  },
+  "direct_regression_a2": {
+    "epochs": 75,
+    "selected_epoch": 74,
+    "train_seconds": 4739.99,
+    "val_seconds": 518.37,
+    "peak_gpu_memory_bytes": 1047283200
+  }
+}

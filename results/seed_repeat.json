@@ -1,0 +1,34 @@
+{
+  "config": "configs/keypoint_a1.yaml",
+  "seed": 1337,
+  "epochs": 10,
+  "final_epoch": {
+    "val_e_pose_mean_rad": {
+      "a": 0.02658687626314125,
+      "b": 0.02674833552194093,
+      "relative_delta": 0.0060728931523075565
+    },
+    "val_e_pose_capped_selection_score": {
+      "a": 0.543621535795525,
+      "b": 0.5574857175505494,
+      "relative_delta": 0.025503371081014834
+    },
+    "val_pixel_error_mean_px": {
+      "a": 2.2684946060180664,
+      "b": 2.282668113708496,
+      "relative_delta": 0.006247979454228779
+    },
+    "val_outlier_rate": {
+      "a": 0.1256461564115391,
+      "b": 0.1289811572452893
+    },
+    "val_pnp_failures": {
+      "a": 1507,
+      "b": 1547
+    }
+  },
+  "max_relative_delta_over_epochs": {
+    "val_e_pose_mean": 0.08649909932783871,
+    "val_e_pose_capped": 0.05026550138677815
+  }
+}

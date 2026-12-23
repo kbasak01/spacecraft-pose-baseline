@@ -1,0 +1,21 @@
+{
+  "python": "3.11.15",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8",
+  "onnxruntime": "1.28.0",
+  "onnxruntime_build_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "verified_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "tensorrt": "10.9.0.34",
+  "gpu_name": "NVIDIA RTX A4000",
+  "driver_version": "595.95",
+  "gpu_memory_total": "16376 MiB"
+}

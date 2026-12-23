@@ -1,0 +1,760 @@
+{
+  "gaps": [
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.35299857286024766,
+      "domain_value": 3.128588253287481,
+      "ratio": 8.862892073294843
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.017021771837035488,
+      "domain_value": 0.06781600798309287,
+      "ratio": 3.9840745506610964
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.570753574371338,
+      "domain_value": 36.968116760253906,
+      "ratio": 23.53527463723878
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.08145739536434884,
+      "domain_value": 0.7513353115727003,
+      "ratio": 9.223659904813681
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.35299857286024766,
+      "domain_value": 3.128588253287481,
+      "ratio": 8.862892073294843
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.017021771837035488,
+      "domain_value": 0.06781600798309287,
+      "ratio": 3.9840745506610964
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.508013264689128,
+      "domain_value": 113.00867927950488,
+      "ratio": 20.51714000109313
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.08145739536434884,
+      "domain_value": 0.7513353115727003,
+      "ratio": 9.223659904813681
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.4939220505479229,
+      "domain_value": 3.5317365316128675,
+      "ratio": 7.150392511723265
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.02857571151173507,
+      "domain_value": 0.09190766627669472,
+      "ratio": 3.2162861890228482
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 8.151308141378133,
+      "domain_value": 129.33867485400108,
+      "ratio": 15.867229236181709
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.11313990328497582,
+      "domain_value": 0.849406528189911,
+      "ratio": 7.507576933758138
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.35299857286024766,
+      "domain_value": 3.9132153483770393,
+      "ratio": 11.085640705766489
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.017021771837035488,
+      "domain_value": 0.13278096271368448,
+      "ratio": 7.800654596061699
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.570753574371338,
+      "domain_value": 56.39604568481445,
+      "ratio": 35.90381496179999
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.08145739536434884,
+      "domain_value": 0.9430311716230741,
+      "ratio": 11.576986563405477
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.35299857286024766,
+      "domain_value": 3.9132153483770393,
+      "ratio": 11.085640705766489
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.017021771837035488,
+      "domain_value": 0.13278096271368448,
+      "ratio": 7.800654596061699
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.508013264689128,
+      "domain_value": 175.46561630553424,
+      "ratio": 31.856425878712457
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.08145739536434884,
+      "domain_value": 0.9430311716230741,
+      "ratio": 11.576986563405477
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.4939220505479229,
+      "domain_value": 4.059841352654012,
+      "ratio": 8.219599323719818
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.02857571151173507,
+      "domain_value": 0.20766367234328717,
+      "ratio": 7.267139166701301
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 8.151308141378133,
+      "domain_value": 206.70175445846385,
+      "ratio": 25.35810827825201
+    },
+    {
+      "run": "keypoint_a0",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.11313990328497582,
+      "domain_value": 0.9792189179505554,
+      "ratio": 8.65493861599039
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29457332085319826,
+      "domain_value": 1.6432538124910578,
+      "ratio": 5.578420366554443
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.018533956704555318,
+      "domain_value": 0.07129925523204733,
+      "ratio": 3.846952724051807
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.4456079006195068,
+      "domain_value": 13.70611572265625,
+      "ratio": 9.481212517434757
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06695014173753544,
+      "domain_value": 0.38620178041543024,
+      "ratio": 5.768498324162727
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29457332085319826,
+      "domain_value": 1.6432538124910578,
+      "ratio": 5.578420366554443
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.018533956704555318,
+      "domain_value": 0.07129925523204733,
+      "ratio": 3.846952724051807
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 4.984366749379355,
+      "domain_value": 42.09100577745641,
+      "ratio": 8.444604479134188
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06695014173753544,
+      "domain_value": 0.38620178041543024,
+      "ratio": 5.768498324162727
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29113603315618286,
+      "domain_value": 2.1193295995984966,
+      "ratio": 7.2795166459575995
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.019638288587944263,
+      "domain_value": 0.0777724437203515,
+      "ratio": 3.960245485347189
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.1847899907518435,
+      "domain_value": 61.323717260592794,
+      "ratio": 11.827618354837218
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06586626646656661,
+      "domain_value": 0.502373887240356,
+      "ratio": 7.627180257671937
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29457332085319826,
+      "domain_value": 3.361853770461058,
+      "ratio": 11.412621349156229
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.018533956704555318,
+      "domain_value": 0.15578455320025109,
+      "ratio": 8.40535864432887
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.4456079006195068,
+      "domain_value": 36.30889892578125,
+      "ratio": 25.11669928631497
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06695014173753544,
+      "domain_value": 0.8043711931207452,
+      "ratio": 12.014480809825924
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29457332085319826,
+      "domain_value": 3.361853770461058,
+      "ratio": 11.412621349156229
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.018533956704555318,
+      "domain_value": 0.15578455320025109,
+      "ratio": 8.40535864432887
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 4.984366749379355,
+      "domain_value": 112.72059959688322,
+      "ratio": 22.6148285759508
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06695014173753544,
+      "domain_value": 0.8043711931207452,
+      "ratio": 12.014480809825924
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.29113603315618286,
+      "domain_value": 3.6984606304164225,
+      "ratio": 12.703548201580208
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.019638288587944263,
+      "domain_value": 0.1775494591111357,
+      "ratio": 9.040984315717381
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.1847899907518435,
+      "domain_value": 154.221116912465,
+      "ratio": 29.744911016174346
+    },
+    {
+      "run": "keypoint_a1",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06586626646656661,
+      "domain_value": 0.8882121103547116,
+      "ratio": 13.485083609613179
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3106002944073076,
+      "domain_value": 1.4830649810540795,
+      "ratio": 4.774834434346199
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.01913416121273414,
+      "domain_value": 0.06828587639244782,
+      "ratio": 3.568793825516757
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.4767253398895264,
+      "domain_value": 11.4503755569458,
+      "ratio": 7.753896576192294
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.07070201767550442,
+      "domain_value": 0.3473293768545994,
+      "ratio": 4.912580832540171
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3106002944073076,
+      "domain_value": 1.4830649810540795,
+      "ratio": 4.774834434346199
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.01913416121273414,
+      "domain_value": 0.06828587639244782,
+      "ratio": 3.568793825516757
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.052236181401633,
+      "domain_value": 34.66860429176721,
+      "ratio": 6.862031592938943
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.07070201767550442,
+      "domain_value": 0.3473293768545994,
+      "ratio": 4.912580832540171
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3071684700046688,
+      "domain_value": 1.9500796673256764,
+      "ratio": 6.348567179750045
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.020248119319698214,
+      "domain_value": 0.07250242565017333,
+      "ratio": 3.580699249418189
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.2993112529203055,
+      "domain_value": 53.857995334853825,
+      "ratio": 10.163206644103827
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "lightbox",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06961814240453561,
+      "domain_value": 0.46142433234421365,
+      "ratio": 6.627932266031734
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3106002944073076,
+      "domain_value": 3.177701117886775,
+      "ratio": 10.230837430307382
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.01913416121273414,
+      "domain_value": 0.15607965188984807,
+      "ratio": 8.157120145197384
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 1.4767253398895264,
+      "domain_value": 32.40178680419922,
+      "ratio": 21.941647460741205
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.07070201767550442,
+      "domain_value": 0.7581512002866356,
+      "ratio": 10.723190443676778
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3106002944073076,
+      "domain_value": 3.177701117886775,
+      "ratio": 10.230837430307382
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.01913416121273414,
+      "domain_value": 0.15607965188984807,
+      "ratio": 8.157120145197384
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.052236181401633,
+      "domain_value": 100.62778396612316,
+      "ratio": 19.91747423379684
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "pipeline_gt_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.07070201767550442,
+      "domain_value": 0.7581512002866356,
+      "ratio": 10.723190443676778
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.3071684700046688,
+      "domain_value": 3.623606584659006,
+      "ratio": 11.796805136295172
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.020248119319698214,
+      "domain_value": 0.14794868014707682,
+      "ratio": 7.3067862654852185
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "pixel_error_mean",
+      "synthetic_value": 5.2993112529203055,
+      "domain_value": 144.72144617993317,
+      "ratio": 27.309482170948375
+    },
+    {
+      "run": "keypoint_a2",
+      "crop_source": "predicted_crop",
+      "domain": "sunlamp",
+      "metric": "outlier_rate",
+      "synthetic_value": 0.06961814240453561,
+      "domain_value": 0.8702973844500179,
+      "ratio": 12.50101416657906
+    },
+    {
+      "run": "direct_regression_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.11277024126779031,
+      "domain_value": 1.1916665097763668,
+      "ratio": 10.567207238180604
+    },
+    {
+      "run": "direct_regression_a0",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.11277024126779041,
+      "domain_value": 1.1917349824253645,
+      "ratio": 10.567814425397966
+    },
+    {
+      "run": "direct_regression_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.11277024126779031,
+      "domain_value": 2.243546566476168,
+      "ratio": 19.89484584987737
+    },
+    {
+      "run": "direct_regression_a0",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.11277024126779041,
+      "domain_value": 2.243546566476168,
+      "ratio": 19.894845849877356
+    },
+    {
+      "run": "direct_regression_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.17191220239417385,
+      "domain_value": 0.6984577479670271,
+      "ratio": 4.0628747595563235
+    },
+    {
+      "run": "direct_regression_a1",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.17191220239417443,
+      "domain_value": 0.698773179899664,
+      "ratio": 4.064709602739307
+    },
+    {
+      "run": "direct_regression_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.17191220239417385,
+      "domain_value": 1.318281695768329,
+      "ratio": 7.668342778517076
+    },
+    {
+      "run": "direct_regression_a1",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.17191220239417443,
+      "domain_value": 1.3182816957683297,
+      "ratio": 7.6683427785170535
+    },
+    {
+      "run": "direct_regression_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.17492531465034905,
+      "domain_value": 0.6333950188910377,
+      "ratio": 3.620945431237924
+    },
+    {
+      "run": "direct_regression_a2",
+      "crop_source": "gt_crop",
+      "domain": "lightbox",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.1749253146503492,
+      "domain_value": 0.6334583547952706,
+      "ratio": 3.621307505214232
+    },
+    {
+      "run": "direct_regression_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_capped_mean",
+      "synthetic_value": 0.17492531465034905,
+      "domain_value": 1.2272952853843868,
+      "ratio": 7.0161102058760125
+    },
+    {
+      "run": "direct_regression_a2",
+      "crop_source": "gt_crop",
+      "domain": "sunlamp",
+      "metric": "e_pose_mean",
+      "synthetic_value": 0.1749253146503492,
+      "domain_value": 1.2272952853843875,
+      "ratio": 7.016110205876011
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "run": "detector",
+  "model": "bbox_detector",
+  "checkpoint": "runs/detector/best.pt",
+  "domain": "synthetic",
+  "split": "validation",
+  "samples": 512,
+  "provider": "CUDAExecutionProvider",
+  "onnx_fp32": "exports/detector.onnx",
+  "onnx_fp16": "exports/detector_fp16.onnx",
+  "outputs": [
+    "boxes"
+  ],
+  "tolerances": {
+    "fp32": {
+      "tensor_max_abs": 0.0001,
+      "pose_rotation_deg": 0.01,
+      "pose_translation_normalised": 0.0001
+    },
+    "fp16": {
+      "tensor_max_abs": 0.05,
+      "pose_rotation_deg": 0.5,
+      "pose_translation_normalised": 0.005
+    }
+  },
+  "tensor_parity": {
+    "ort_fp32": {
+      "boxes": {
+        "max": 0.00015050172805786133,
+        "mean": 1.1215710401302204e-05,
+        "p99": 5.078554153442372e-05
+      }
+    },
+    "ort_fp16": {
+      "boxes": {
+        "max": 0.001027613878250122,
+        "mean": 8.98694088391494e-05,
+        "p99": 0.0003778529167175289
+      }
+    }
+  },
+  "pose_parity": {},
+  "tf32_ablation": {
+    "samples": 192,
+    "cells": {
+      "torch_tf32=True|ort_tf32=True": {
+        "boxes": {
+          "max": 0.00011742115020751953,
+          "mean": 1.0794639820232987e-05,
+          "p99": 4.47148084640504e-05
+        }
+      },
+      "torch_tf32=True|ort_tf32=False": {
+        "boxes": {
+          "max": 5.2809715270996094e-05,
+          "mean": 8.198422923063239e-06,
+          "p99": 3.182023763656627e-05
+        }
+      },
+      "torch_tf32=False|ort_tf32=True": {
+        "boxes": {
+          "max": 0.00010120868682861328,
+          "mean": 8.876425757383307e-06,
+          "p99": 3.2748579978943166e-05
+        }
+      },
+      "torch_tf32=False|ort_tf32=False": {
+        "boxes": {
+          "max": 2.384185791015625e-07,
+          "mean": 3.441042887667815e-08,
+          "p99": 1.1920928955078125e-07
+        }
+      }
+    }
+  },
+  "tolerance_check": {
+    "checks": {
+      "ort_fp32.tensor.boxes": {
+        "measured": 0.00015050172805786133,
+        "threshold": 0.0001,
+        "within": false
+      },
+      "ort_fp16.tensor.boxes": {
+        "measured": 0.001027613878250122,
+        "threshold": 0.05,
+        "within": true
+      }
+    },
+    "failed": [
+      "ort_fp32.tensor.boxes"
+    ],
+    "all_within": false
+  }
+}
