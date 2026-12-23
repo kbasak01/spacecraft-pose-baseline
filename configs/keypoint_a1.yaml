@@ -1,0 +1,50 @@
+# Keypoint network with photometric augmentation (A1).
+
+inherits: base.yaml
+
+run_name: keypoint_a1
+
+model:
+  name: keypoint_net
+  backbone: resnet18
+  pretrained: true
+  decoder_channels: 256                 # 3x ConvTranspose2d, stride 2
+  heatmap_size: 64                      # stride 4 from the 256 px crop
+  heatmap_init_bias: -1.0
+  softargmax_locate_exponent: 8.0       # first pass: find the peak
+  softargmax_refine_exponent: 2.0       # second pass: sub-pixel centroid inside the window
+  softargmax_window_sigma: 4.0          # heatmap px
+
+loss:
+  heatmap_mse_weight: 1.0
+  coord_l1_weight: 0.1                  # on coordinates in crop widths
+  heatmap_sigma: 2.0                    # heatmap px
+  mask_out_of_crop_keypoints: true
+
+train:
+  # Schedule of the official KRN baseline.
+  batch_size: 48
+  epochs: 75
+  optimizer: adamw
+  lr: 1.0e-3
+  weight_decay: 0.01
+  lr_schedule: exponential
+  lr_gamma: 0.95                        # per epoch
+  grad_clip_norm: 1.0
+  ema_decay: 0.999
+  ema_warmup_steps: 1000
+  checkpoint_metric: val_e_pose         # capped E_pose on synthetic validation
+  val_interval: 1
+  overfit_loss_threshold: 1.0e-3        # for --overfit-batch
+
+augmentation:
+  level: a1
+  brightness_contrast: true
+  gamma: true
+  gaussian_blur: true
+  gaussian_noise: true
+  shot_noise: true
+  jpeg_compression: true
+  sun_flare: true
+  coarse_dropout: true
+  style_randomization: false

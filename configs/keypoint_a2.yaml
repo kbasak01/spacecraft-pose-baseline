@@ -1,0 +1,19 @@
+# Keypoint network with photometric augmentation and style randomisation (A2).
+
+inherits: keypoint_a1.yaml
+
+run_name: keypoint_a2
+
+augmentation:
+  level: a2
+  brightness_contrast: true
+  gamma: true
+  gaussian_blur: true
+  gaussian_noise: true
+  jpeg_compression: true
+  shot_noise: true
+  sun_flare: true
+  coarse_dropout: true
+  style_randomization: true
+  style_texture_bank: assets/style_textures   # procedural, see scripts/build_style_bank.py
+  style_probability: 0.5

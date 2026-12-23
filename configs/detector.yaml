@@ -1,0 +1,44 @@
+# Bounding-box regressor on full frames resized to 224x224.
+
+inherits: base.yaml
+
+run_name: detector
+
+model:
+  name: bbox_detector
+  backbone: mobilenetv3_small_100
+  pretrained: true
+
+data:
+  input_size: 224
+
+loss:
+  type: l1                              # on normalised box corners
+  bbox_weight: 1.0
+
+train:
+  batch_size: 64
+  epochs: 25
+  optimizer: adamw
+  lr: 1.0e-3
+  weight_decay: 0.01
+  lr_schedule: exponential
+  lr_gamma: 0.95
+  grad_clip_norm: 1.0
+  ema_decay: 0.999
+  ema_warmup_steps: 500
+  checkpoint_metric: val_bbox_iou       # median IoU
+  val_interval: 1
+  overfit_loss_threshold: 1.0e-2        # for --overfit-batch
+
+augmentation:
+  level: a1
+  brightness_contrast: true
+  gamma: true
+  gaussian_blur: true
+  gaussian_noise: true
+  shot_noise: true
+  jpeg_compression: true
+  sun_flare: true
+  coarse_dropout: true
+  style_randomization: false

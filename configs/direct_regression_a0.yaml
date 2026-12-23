@@ -1,0 +1,17 @@
+# Direct pose regression without augmentation (A0). This also switches the crop jitter off.
+
+inherits: direct_regression_a1.yaml
+
+run_name: direct_regression_a0
+
+augmentation:
+  level: a0
+  brightness_contrast: false
+  gamma: false
+  gaussian_blur: false
+  gaussian_noise: false
+  shot_noise: false
+  jpeg_compression: false
+  sun_flare: false
+  coarse_dropout: false
+  style_randomization: false

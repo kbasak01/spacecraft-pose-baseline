@@ -1,0 +1,23 @@
+# Direct pose regression with the backbone, data and augmentation of keypoint_a1.
+
+inherits: keypoint_a1.yaml
+
+run_name: direct_regression_a1
+
+model:
+  name: direct_pose
+  backbone: resnet18
+  pretrained: true
+  pooling: avg
+
+loss:
+  # rotation_weight * 2 * arccos(|<q_gt, q_pred>|) + translation_weight * |t_gt - t_pred|_1 / ||t_gt||
+  rotation_weight: 1.0
+  translation_weight: 1.0
+  arccos_clamp_eps: 1.0e-7
+
+train:
+  overfit_loss_threshold: 1.0e-1        # radians plus normalised translation
+
+augmentation:
+  level: a1

@@ -1,0 +1,11 @@
+# Direct pose regression with photometric augmentation and style randomisation (A2).
+
+inherits: direct_regression_a1.yaml
+
+run_name: direct_regression_a2
+
+augmentation:
+  level: a2
+  style_randomization: true
+  style_texture_bank: assets/style_textures
+  style_probability: 0.5
